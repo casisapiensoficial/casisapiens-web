@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-89yvbJH/XghI2TQp/LOM6imHSkpCuu9xmtmM8KIlwf0='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Autorización · Casi Sapiens Publicador</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; max-width: 680px; margin: 0 auto; padding: 24px 18px; line-height: 1.6; color: #1d1d1f; }
+  textarea { width: 100%; height: 110px; font-family: Consolas, monospace; font-size: 13px; }
+  .aviso { background: #fff4d6; padding: 10px 14px; border-radius: 8px; }
+</style></head>
+<body>
+<h1>Casi Sapiens Publicador</h1>
+<p id="estado">Esta página solo sirve para terminar la autorización de la herramienta del titular de Casi Sapiens. No guarda ni envía nada: el código se muestra únicamente en tu pantalla.</p>
+<textarea id="codigo" readonly hidden></textarea>
+<p class="aviso" id="instrucciones" hidden>Copia el texto del recuadro y pégalo en <b>configuracion\secretos\meta_bisu_codigo.txt</b>. Es de un solo uso, caduca en pocos minutos y no sirve sin la clave secreta de la app. No lo compartas con nadie.</p>
+<script>
+(function () {
+  var q = new URLSearchParams(window.location.search);
+  var est = document.getElementById("estado");
+  if (q.get("error")) {
+    est.textContent = "Meta no ha concedido la autorización: " + (q.get("error_description") || q.get("error"));
+  } else if (q.get("code")) {
+    var t = document.getElementById("codigo");
+    t.value = "code=" + q.get("code") + "\nstate=" + (q.get("state") || "");
+    t.hidden = false;
+    document.getElementById("instrucciones").hidden = false;
+    est.textContent = "Autorización recibida.";
+  }
+  history.replaceState(null, "", window.location.pathname);  // quita el código de la barra de direcciones y del historial
+})();
+</script>
+</body>
+</html>
