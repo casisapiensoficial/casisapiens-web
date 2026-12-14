@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio · Casi Sapiens</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; max-width: 780px; margin: 0 auto; padding: 24px 18px 60px; line-height: 1.6; color: #1d1d1f; }
+  header { border-bottom: 3px solid #1d1d1f; margin-bottom: 24px; }
+  h1 { margin: 0 0 4px; font-size: 30px; } h2 { margin-top: 34px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+  nav a { margin-right: 14px; white-space: nowrap; } table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  td, th { border: 1px solid #ccc; padding: 6px 8px; vertical-align: top; text-align: left; } th { background: #f4f4f6; }
+  .en { background: #f4f4f6; padding: 10px 14px; border-radius: 8px; font-size: 15px; } footer { margin-top: 48px; font-size: 13px; color: #666; }
+</style></head>
+<body>
+<header>
+  <h1>Casi Sapiens</h1>
+  <p>Canal de divulgación con animación 2D · Contacto: <a href="mailto:casisapiensoficial@gmail.com">casisapiensoficial@gmail.com</a></p>
+  <nav><a href="index.html">Inicio</a><a href="privacidad.html">Privacidad</a><a href="condiciones.html">Condiciones de uso</a><a href="eliminacion-datos.html">Eliminación de datos</a></nav>
+</header><h2 id="canal">El canal</h2>
+<p><b>Casi Sapiens</b> es un canal de divulgación multidisciplinar con animación 2D original: ciencia, historia, tecnología, cuerpo humano y curiosidades cotidianas contadas con humor. Todo el contenido (guiones, ilustraciones, animación y voz) se produce para el propio canal.</p>
+<p>YouTube, Instagram y TikTok: <b>@casisapiensoficial</b> · Facebook: <b>casisapiensoficiales</b>.</p>
+
+<h2 id="aplicacion">La aplicación «Casi Sapiens Publicador»</h2>
+<p>Casi Sapiens Publicador es una <b>herramienta interna de un solo usuario</b>. No tiene registro público ni usuarios externos: la usa únicamente el titular de las cuentas oficiales de Casi Sapiens, en su propio ordenador. Sirve para:</p>
+<ul>
+  <li>subir los vídeos originales del canal a <b>nuestro propio</b> canal de YouTube, nuestra página de Facebook y nuestra cuenta de Instagram, <b>solo después de que una persona apruebe cada publicación</b>;</li>
+  <li>programar esas publicaciones en la fecha elegida (zona horaria de Madrid);</li>
+  <li>consultar las estadísticas de <b>nuestras propias</b> publicaciones para mejorar el canal.</li>
+</ul>
+<p>No lee comentarios, mensajes ni datos de seguidores, no publica en cuentas ajenas y no modifica ni borra contenido publicado.</p>
+
+<h2 id="apis">Uso de las API</h2>
+<table>
+<tr><th>Servicio</th><th>Permisos</th><th>Para qué</th></tr>
+<tr><td>YouTube Data API v3 (Google)</td><td><code>youtube.upload</code></td><td>Subir nuestros vídeos (en privado o programados) y su miniatura.</td></tr>
+<tr><td>YouTube Data API v3</td><td><code>youtube.readonly</code></td><td>Comprobar el estado de nuestras subidas y que la cuenta autorizada es la del canal.</td></tr>
+<tr><td>YouTube Analytics API</td><td><code>yt-analytics.readonly</code></td><td>Leer las estadísticas de nuestros propios vídeos.</td></tr>
+<tr><td>Meta Graph API (Facebook)</td><td><code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>pages_manage_posts</code>, <code>read_insights</code></td><td>Publicar o programar Reels y vídeos en nuestra página y leer sus estadísticas.</td></tr>
+<tr><td>Meta Graph API (Instagram)</td><td><code>instagram_basic</code>, <code>instagram_content_publish</code>, <code>instagram_manage_insights</code></td><td>Publicar Reels en nuestra cuenta profesional y leer sus estadísticas.</td></tr>
+</table>
+<p>Documentos: <a href="privacidad.html">Política de privacidad</a> · <a href="condiciones.html">Condiciones de uso</a> · <a href="eliminacion-datos.html">Instrucciones de eliminación de datos</a>.</p>
+
+<h2 id="english">English</h2>
+<div class="en">
+<p><b>Casi Sapiens</b> is an animated educational channel. <b>Casi Sapiens Publicador</b> is an internal, single-user tool used only by the owner of the Casi Sapiens accounts to upload our own original videos to our own YouTube channel, Facebook Page and Instagram account after explicit human approval of each upload, to schedule them, and to read analytics for our own content. It does not access other people's data. This tool uses YouTube API Services: <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><a href="privacidad.html#english">Privacy policy</a> · <a href="condiciones.html#english">Terms of use</a> · <a href="eliminacion-datos.html#english">Data deletion instructions</a></p>
+</div>
+<!-- anclas antiguas (por si ya se pegaron en alguna consola) -->
+<p id="privacidad" style="display:none"></p><p id="eliminacion" style="display:none"></p><p id="condiciones" style="display:none"></p><footer>Casi Sapiens · <a href="mailto:casisapiensoficial@gmail.com">casisapiensoficial@gmail.com</a> · Página informativa estática: no usa cookies ni analítica propia. El alojamiento puede registrar direcciones IP por seguridad, según sus propias condiciones.</footer>
+</body>
+</html>
